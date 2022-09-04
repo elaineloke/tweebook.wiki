@@ -50,3 +50,48 @@ Project ideas
 
 <img width="374" alt="Screenshot 2022-09-04 at 7 08 32 PM" src="https://user-images.githubusercontent.com/89115854/188327556-ae3de38b-cf6b-4d7d-8c6c-b99c7899cfb0.png">
 
+## 17 Feb 2022
+### Aim: 
+Finalise critical review paper with Stefan      
+### Notes: 
+Planned meeting with Stefan     
+
+### Tasks: 
+* Discuss with Stefan my direction for the project      
+* Consider engineering aspect which focuses on learning and utilising programming skills to build twitter bot      
+* Consider research-based approach related to twitter bots, does not utilise programming skills       
+* Discussion with Stefan about potential papers for critical review      
+
+Useful questions posted by Stefan to facilitate in choosing a suitable paper:    
+* What are you hoping to find out from your project?      
+* What theoretical issues or perspectives does your project aim to address?     
+* What research gap have you identified?     
+* How does the chosen paper relate to your project? Can it be included in the final dissertation literature review?       
+* Presented potential papers and discussed each paper’s summary – main focus on Gilani et. al’s “A large-scale behavioural analysis of bots and humans on twitter”     
+
+### Results: 
+* Confirm project direction will focus on engineering aspect of building a twitter bot for books recommendation, utilising Stefan’s prototype as a reference on how the twitter bot automates tweet drafts creation, with additional hashtag search that allows users to view and interact with tweets on bot’s web page         
+* Chosen paper for critical review – “A large-scale behavioural analysis of bots and humans on twitter” – agreed and approved by Stefan       
+* Critical review paper focuses on the analysis of bots vs humans behaviour, methodology include using a range of attributes across popularity-based partitioned dataset based on profile’s number of followers. Also performs methodical comparison that provides insight into bots and humans interactions      
+
+## 23 Feb 2022
+### Aim: 
+complete first draft for critical review and conduct more research to support critiques and synthesis     
+### Notes: 
+Main critiques          
+* Number of accounts used due not substantial due to lack of powerful tool to identify activity of Twitter profiles (bots or humans)      
+* Smallest popularity group starts with 900 followers and more      
+* No classifications of bots nature – good or bad motives      
+ 
+Synthesis      
+* Segregate good bots vs spambots to conduct more accurate analysis       
+* Perform comparison analysis between human-controlled bots vs. automated bots       
+
+### Tasks: 
+* Read research papers that focus on specific identified critiques and synthesis to support arguments       
+* Conduct external research beyond journals and scholarly papers as supporting evidence     
+
+### Results: 
+* [“Who is tweeting on Twitter: human, bot or cyborg?” ](https://dl.acm.org/doi/abs/10.1145/1920261.1920265)uses depth-first search-based crawling method to collect active twitter profiles – can be applied to Gilani et.al.’s research to collect more active users (bots and humans) for analysis       
+* Sysomos [“An in-depth look inside Twitter” ](https://web.archive.org/web/20150418193013/http://sysomos.com/uploads/Inside-%20Twitter-BySysomos.pdf)revealed that 93.6% of twitter users have less than 100 followers, proving that Gilani et.al’s research that starts with dataset of minimum of 900 followers excludes a huge majority of twitter users         
+* [“Behaviour enhanced deep model”](https://dl.acm.org/doi/10.1109/ISI.2017.8004887) by Cai, C. et.al. can be used besides BotOrNot and Debot to identify nature of twitter nature        
