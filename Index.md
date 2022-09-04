@@ -2,7 +2,7 @@ This wiki(or known as logbook) contains all the log entries relating to the work
 
 ## Log entries – monthly view
 #### January 2022
-#### [February 2022](../February-2022)
+#### [February 2022](../wiki/February-2022)
 #### March 2022
 #### April 2022
 #### May 2022
